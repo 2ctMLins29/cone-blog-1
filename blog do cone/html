@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Cone - Atari Style</title>
+    <style>
+        body {
+            font-family: 'Press Start 2P', cursive;
+            background-color: #000000;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.5;
+        }
+        header {
+            background-color: #5d3dc6;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 4px solid #ffffff;
+        }
+        h1 {
+            margin: 0;
+        }
+        .button {
+            background-color: #e63946;
+            border: 3px solid #ffffff;
+            color: #ffffff;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+            margin: 10px 2px;
+            cursor: pointer;
+            font-family: 'Press Start 2P', cursive;
+            text-shadow: 2px 2px 0px #000000;
+            box-shadow: 3px 3px 0px #000000;
+        }
+        .button:hover {
+            background-color: #ff6b6b;
+            transform: translate(1px, 1px);
+            box-shadow: 2px 2px 0px #000000;
+        }
+        .button i {
+            margin-right: 8px;
+        }
+        .info {
+            display: none;
+            margin-top: 10px;
+            background-color: #1d3557;
+            padding: 15px;
+            border: 3px solid #ffffff;
+            box-shadow: 4px 4px 0px #000000;
+            color: #ffffff;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.8em;
+        }
+    </style>
+    <script>
+        function toggleInfo(id) {
+            var info = document.getElementById(id);
+            if (info.style.display === "none") {
+                info.style.display = "block";
+            } else {
+                info.style.display = "none";
+            }
+        }
+    </script>
+</head>
+<body>
+
+<header>
+    <h1><i class="fa-solid fa-ice-cream"></i> Cone</h1>
+    <p style="text-shadow: 2px 2px 0px #000000;">BLOG GEOMETRIA ESPACIAL</p>
+</header>
+
+<div>
+    <h2>Tudo sobre a cone</h2>
+    <p>Cone é um sólido geométrico que faz parte dos estudos da geometria espacial.</p>
+
+    <button class="button" onclick="toggleInfo('quantoPossui')"><i class="fa-solid fa-ice-cream"></i> QUANTO ELE POSSUÍ</button>
+    <div id="quantoPossui" class="info">
+        <p>Um cone possui 1 face (a base), 1 aresta (a circunferência da base) e 1 vértice (o ponto na ponta do cone).</p>
+    </div>
+
+    <button class="button" onclick="toggleInfo('oQuePossui')"><i class="fa-solid fa-ice-cream"></i> O QUE ELE POSSUÍ?</button>
+    <div id="oQuePossui" class="info">
+        <p>Ele possui uma base circular (r) formada por segmentos de reta que têm uma extremidade num vértice (V) em comum. Além disso, o cone possui a altura (h), caracterizada pela distância do vértice do cone ao plano da base.</p>
+        <p>Possui também a denominada geratriz, ou seja, a lateral formada por qualquer segmento que tenha uma extremidade no vértice e a outra na base do cone.</p>
+    </div>
+
+    <button class="button" onclick="toggleInfo('classificacao')"><i class="fa-solid fa-ice-cream"></i> Classificação do Cone</button>
+    <div id="classificacao" class="info">
+        <p><strong>Cone Reto:</strong> No cone reto, o eixo é perpendicular à base, ou seja, a altura e o centro da base do cone formam um ângulo de 90º, donde todas as geratrizes são congruentes entre si e, de acordo com o Teorema de Pitágoras, tem-se a relação: 
+        $$g² = h² + r²$$. O cone reto é também chamado de “cone de revolução” obtido pela rotação de um triângulo em torno de um de seus catetos.</p>
+        <p><strong>Cone Oblíquo:</strong> No cone oblíquo, o eixo não é perpendicular à base da figura.</p>
+    </div>
+
+    <button class="button" onclick="toggleInfo('formulas')"><i class="fa-solid fa-ice-cream"></i> Fórmulas do Cone</button>
+    <div id="formulas" class="info">
+        <h4>Áreas do Cone</h4>
+        <p><strong>Área da Base:</strong> Para calcular a área da base de um cone (circunferência), utiliza-se a seguinte fórmula:</p>
+        $$A_b = \pi r²$$
+        <p>Donde:</p>
+        <ul>
+            <li>$A_b$: área da base</li>
+            <li>$\pi$ (Pi) = 3,14</li>
+            <li>$r$: raio</li>
+        </ul>
+
+        <p><strong>Área Lateral:</strong> Formada pela geratriz do cone, a área lateral é calculada através da fórmula:</p>
+        $$A_l = \π r g$$
+        <p>Donde:</p>
+        <ul>
+            <li>$A_l$: área lateral</li>
+            <li>π\pi$ (Pi) = 3,14</li>
+            <li>$r$: raio</li>
+            <li>$g$: geratriz</li>
+        </ul>
+
+        <p><strong>Área Total:</strong> Para calcular a área total do cone, soma-se a área da lateral e a área da base. Para isso utiliza-se a seguinte expressão:</p>
+        $$A_t = \pi r (g + r)$$
+        <p>Donde:</p>
+        <ul>
+            <li>$A_t$: área total</li>
+            <li>π\pi$ = 3,14</li>
+            <li>$r$: raio</li>
+            <li>$g$: geratriz</li>
+        </ul>
+
+        <h4>Volume do Cone</h4>
+        <p>O volume do cone corresponde a 1/3 do produto da área da base pela altura, calculado pela seguinte fórmula:</p>
+        $$V = \frac{1}{3} \pi r² h$$
+        <p>Donde:</p>
+        <ul>
+            <li>$V$: volume</li>
+            <li>π\pi$ = 3,14</li>
+            <li>$r$: raio</li>
+            <li>$h$: altura</li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2023 Blog Cone - Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
